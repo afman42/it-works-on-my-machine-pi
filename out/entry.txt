@@ -1,1 +1,0 @@
-The demo worked because the one env var nobody documented, CACHE_BUST=never, has sat in my shell history since March — and prod never got the memo.
